@@ -17,5 +17,8 @@ public class Calculator {
     // Уравнение: (25 - 7) / 3 + 4 * 6 = 30
     public int solver(){
         return add(div(dif(25, 7), 3), times(4, 6));
+    // Уравнение: (12 + 8) * 3 - 40 / 5 = 52
+    public int solver(){
+        return dif(times(add(12, 8), 3), div(40, 5));
     }
 }
